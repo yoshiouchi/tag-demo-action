@@ -1,0 +1,7 @@
+name: tag-demo-action
+description: Prints a message to show which code ran
+runs:
+  using: composite
+  steps:
+    - run: echo "Hello from the ORIGINAL code"
+      shell: bash
